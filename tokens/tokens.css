@@ -1,0 +1,65 @@
+/* Mootion 3.0 Design System — Semantic CSS Tokens */
+:root {
+  /* Brand */
+  --mootion-bg-brand: #3021D9;
+  --mootion-text-brand: #3021D9;
+  --mootion-border-selected: #3021D9;
+  --mootion-purple-30: #EDEAFF;
+
+  /* Neutral Surfaces & Text */
+  --mootion-bg-secondary: #F7F7F7;
+  --mootion-bg-default: #FFFFFF;
+  --mootion-bg-loading: #E6E6E6;
+  --mootion-bg-cover-blur: #F7F7F7D9;
+  --mootion-bg-cover-light: #0000001F;
+  --mootion-bg-cover-dark: #00000099;
+  --mootion-text-primary: #000000E5;
+  --mootion-text-secondary: #00000099;
+  --mootion-text-tertiary: #0000005C;
+  --mootion-text-white-primary: #FFFFFF;
+  --mootion-border-default: #0000003D;
+  --mootion-border-disable: #0000001F;
+
+  /* Muted Editorial Agentic Semantic States */
+  --mootion-success: #1F6B4B;
+  --mootion-success-container: #EDF6F1;
+  --mootion-success-border: #CBE6D7;
+  --mootion-warning: #8F5B14;
+  --mootion-warning-container: #FBF4E9;
+  --mootion-warning-border: #EDD9B8;
+  --mootion-error: #A63A32;
+  --mootion-error-container: #FBF0EF;
+  --mootion-error-border: #EED0CD;
+
+  /* Typography */
+  --mootion-font-brand: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mootion-weight-regular: 400;
+  --mootion-weight-medium: 500;
+  --mootion-weight-semibold: 600;
+
+  /* Spacers */
+  --mootion-spacer-2: 2px;
+  --mootion-spacer-4: 4px;
+  --mootion-spacer-6: 6px;
+  --mootion-spacer-8: 8px;
+  --mootion-spacer-10: 10px;
+  --mootion-spacer-12: 12px;
+  --mootion-spacer-16: 16px;
+  --mootion-spacer-24: 24px;
+  --mootion-spacer-40: 40px;
+
+  /* Radii */
+  --mootion-radius-sm: 4px;
+  --mootion-radius-md: 8px;
+  --mootion-radius-card: 16px;
+  --mootion-radius-full: 999px;
+
+  /* Elevation & Blur */
+  --mootion-shadow-3: 0px 6px 12px 0px rgba(3, 4, 71, 0.10), 0px 0.8px 4px 0px rgba(3, 4, 71, 0.08);
+  --mootion-blur-60: 60px;
+
+  /* Motion */
+  --mootion-motion-state: 120ms ease-out;
+  --mootion-motion-enter: 220ms cubic-bezier(0.2, 0, 0, 1);
+  --mootion-motion-exit: 150ms cubic-bezier(0.3, 0, 1, 1);
+}
